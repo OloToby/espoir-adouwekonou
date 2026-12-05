@@ -34,7 +34,7 @@ const cvData = {
     },
     {
       title: 'Fondateur & CEO',
-      company: 'UHIFADHI (uhifadhi.com)',
+      company: 'UHIFADHI',
       duration: 'Octobre 2024 – Présent',
       description: 'Développement complet de la plateforme UHIFADHI dédiée à la traçabilité textile africaine. Pilotage stratégique de la roadmap produit, conception UX et définition de la stratégie de certification. Technologies clés : Next.js, Firebase, Stripe, Algolia, IA, CMS headless.',
     },
@@ -49,7 +49,6 @@ const cvData = {
     {
       name: 'UHIFADHI Trace',
       description: 'Plateforme incontournable du textile africain, reliant tisserands et marques de mode pour des textiles certifiés authentiques et haut de gamme. Intègre une base de données riche, assure traçabilité complète et logistique optimisée.',
-      link: 'https://uhifadhi.com/',
     },
     {
       name: "L'Atelier Créatif",
