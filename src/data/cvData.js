@@ -91,7 +91,6 @@ const cvData = {
   ],
   contact: {
     email: 'espoiradouwekonou20@gmail.com',
-    website: 'uhifadhi.com',
     github: 'olotoby',
     linkedin: 'espoiradouwekonou', // J'ai mis juste le "handle" pour simplifier l'affichage
     linkedinFullUrl: 'https://www.linkedin.com/in/espoiradouwekonou/', // L'URL complète pour le lien

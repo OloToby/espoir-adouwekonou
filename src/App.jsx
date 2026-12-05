@@ -249,9 +249,6 @@ const App = () => {
             <a href={`mailto:${cvData.contact.email}`} className="text-indigo-400 hover:text-indigo-300 transition-colors duration-300 flex items-center gap-2">
               <i className="fas fa-envelope"></i> {cvData.contact.email}
             </a>
-            <a href={`https://${cvData.contact.website}`} target="_blank" rel="noopener noreferrer" className="text-indigo-400 hover:text-indigo-300 transition-colors duration-300 flex items-center gap-2">
-              <i className="fas fa-globe"></i> {cvData.contact.website}
-            </a>
             <a href={`https://github.com/${cvData.contact.github}`} target="_blank" rel="noopener noreferrer" className="text-indigo-400 hover:text-indigo-300 transition-colors duration-300 flex items-center gap-2">
               <i className="fab fa-github"></i> {cvData.contact.github}
             </a>
