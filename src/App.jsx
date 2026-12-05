@@ -164,9 +164,11 @@ const App = () => {
               >
                 <h3 className="text-2xl font-semibold text-indigo-300 mb-2 group-hover:text-white transition-colors duration-300">{project.name}</h3>
                 <p className="text-gray-300 text-sm mb-4">{project.description}</p>
+                {project.link && (
                 <span className="text-indigo-400 group-hover:text-white flex items-center gap-1 transition-colors duration-300">
                   Voir le projet <i className="fas fa-arrow-right text-sm"></i>
                 </span>
+                )}
               </a>
             ))}
           </div>
