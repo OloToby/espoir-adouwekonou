@@ -1,12 +1,7 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**[olotoby.github.io/espoir-adouwekonou](https://olotoby.github.io/espoir-adouwekonou/)** (English) · [Français](https://olotoby.github.io/espoir-adouwekonou/fr.html)
 
-Currently, two official plugins are available:
+Deux pages HTML sans dépendance ni étape de compilation, dans `site/`. *Two dependency-free HTML pages in `site/`.*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+L’ancienne version React reste sous l’étiquette `v1-react`.
